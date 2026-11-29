@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Aquí Bajo</title>
+<style>
+  :root{
+    --azul:#1EA7E6; --azul-oscuro:#0B79B5; --azul-suave:#E3F4FC;
+    --tinta:#1C2B3A; --tinta-suave:#6B7C8F; --fondo:#F2F5F8; --linea:#E2E8EE;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fondo);color:var(--tinta);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  header{background:#fff;border-bottom:1px solid var(--linea)}
+  .cab{max-width:820px;margin:0 auto;padding:28px 22px;display:flex;gap:18px;align-items:center}
+  .logo{width:64px;height:64px;border-radius:16px;background:var(--azul);display:grid;place-items:center;flex:none}
+  .logo svg{width:34px;height:34px}
+  h1{margin:0;font-size:28px;line-height:1.2}
+  .sub{margin:4px 0 0;color:var(--tinta-suave);font-size:15px}
+  main{max-width:820px;margin:0 auto;padding:26px 22px 60px}
+  .tarjeta{background:#fff;border-radius:20px;padding:24px 26px;margin:0 0 18px;
+    box-shadow:0 1px 3px rgba(28,43,58,.08)}
+  h2{font-size:20px;margin:0 0 10px;color:var(--tinta)}
+  h3{font-size:16px;margin:18px 0 6px}
+  p{margin:0 0 10px}
+  ul{margin:6px 0 10px;padding-left:22px}
+  li{margin:4px 0}
+  .resumen{background:var(--azul-suave);border-radius:20px;padding:22px 26px;margin:0 0 18px}
+  .resumen h2{color:var(--azul-oscuro)}
+  .resumen ul{list-style:none;padding:0}
+  .resumen li{padding-left:28px;position:relative}
+  .resumen li::before{content:"✓";position:absolute;left:0;color:var(--azul-oscuro);font-weight:800}
+  table{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:15px}
+  th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--linea);vertical-align:top}
+  th{color:var(--tinta-suave);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  a{color:var(--azul-oscuro)}
+  .pendiente{background:#FFF4D6;border-radius:6px;padding:1px 6px}
+  footer{max-width:820px;margin:0 auto;padding:0 22px 40px;color:var(--tinta-suave);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="cab">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+    </div>
+    <div>
+      <h1>Política de privacidad de Aquí Bajo</h1>
+      <p class="sub">Silicon Informática · Última actualización: 29 de noviembre de 2026</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="resumen">
+    <h2>En resumen</h2>
+    <ul>
+      <li>Tu ubicación se usa solo dentro de tu teléfono para saber cuándo llegas a tu parada. No la enviamos a ningún servidor nuestro.</li>
+      <li>Tus paradas, tu historial de viajes, tu alias y tu clave se guardan solo en tu teléfono.</li>
+      <li>No pedimos cuenta, no mostramos publicidad y no usamos herramientas de análisis ni rastreo.</li>
+      <li>No vendemos ni compartimos tus datos con terceros.</li>
+    </ul>
+  </section>
+
+  <section class="tarjeta">
+    <h2>1. Quiénes somos</h2>
+    <p>Aquí Bajo es una alarma basada en la ubicación desarrollada por <strong>Silicon Informática</strong>. Te despierta o te avisa cuando entras al radio que elegiste alrededor de un lugar, por ejemplo tu paradero, tu hotel o tu casa.</p>
+    <p>Esta política explica qué información usa la app, para qué la usa y qué control tienes sobre ella.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>2. Información que usa la app</h2>
+    <table>
+      <tr><th>Dato</th><th>Para qué se usa</th><th>Dónde queda</th></tr>
+      <tr><td>Ubicación precisa, también en segundo plano</td><td>Calcular la distancia y el tiempo hasta tu parada, hacer sonar la alarma al entrar al radio, avisarte minutos antes y detectar si vas caminando o en vehículo.</td><td>Solo en tu teléfono.</td></tr>
+      <tr><td>Paradas guardadas (nombre, coordenadas, radio, sonido)</td><td>Configurar tus alarmas.</td><td>Solo en tu teléfono.</td></tr>
+      <tr><td>Historial de viajes (fecha, punto de salida, destino, ruta recorrida, distancia, duración, velocidad máxima)</td><td>Mostrarte tus viajes anteriores en la pestaña Historial.</td><td>Solo en tu teléfono.</td></tr>
+      <tr><td>Nombre o alias</td><td>Personalizar las notificaciones (por ejemplo, “Calin, ¡estamos a 5 min de llegar!”).</td><td>Solo en tu teléfono.</td></tr>
+      <tr><td>Clave de 4 dígitos</td><td>Apagar la alarma. Se guarda cifrada (SHA-256 con sal), nunca en texto legible.</td><td>Solo en tu teléfono.</td></tr>
+      <tr><td>Audio que eliges de tu almacenamiento</td><td>Usarlo como sonido de alarma. La app solo accede al archivo que tú seleccionas.</td><td>El archivo sigue en tu teléfono; la app no lo copia ni lo envía.</td></tr>
+    </table>
+    <p>La app <strong>no</strong> recopila tu nombre real, correo, número de teléfono, contactos, fotos, mensajes ni identificadores publicitarios.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>3. Por qué necesita la ubicación “todo el tiempo”</h2>
+    <p>Aquí Bajo está pensada para que puedas dormir o dejar el teléfono bloqueado durante el viaje. Para avisarte al llegar, necesita seguir leyendo el GPS mientras la pantalla está apagada o la app no está abierta.</p>
+    <ul>
+      <li>La ubicación en segundo plano se usa <strong>solo mientras tienes una alarma activa</strong>. Lo verás siempre con una notificación fija de “Viaje en curso”.</li>
+      <li>Cuando apagas la alarma con tu clave, la app deja de leer tu ubicación.</li>
+      <li>El GPS funciona sin internet, incluso en modo avión.</li>
+    </ul>
+  </section>
+
+  <section class="tarjeta">
+    <h2>4. Servicios de terceros</h2>
+    <p>Algunas funciones necesitan conectarse a servicios externos. Esos servicios reciben la información mínima para responder y se rigen por sus propias políticas:</p>
+    <h3>Mapas</h3>
+    <ul>
+      <li><strong>OpenStreetMap</strong>: para dibujar el mapa, el teléfono descarga imágenes del mapa (“teselas”) de los servidores de OpenStreetMap. Estos servidores reciben, como cualquier sitio web, tu dirección IP y qué zona del mapa estás viendo. <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener">Política de privacidad de OpenStreetMap</a>.</li>
+      <li><strong>Google Maps</strong> (si está disponible en tu versión): el mapa lo proporciona Google. <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>.</li>
+    </ul>
+    <h3>Buscador de lugares</h3>
+    <ul>
+      <li>Cuando escribes en el buscador, el texto que escribes y la posición aproximada del mapa (para mostrar primero lo cercano) se envían a <strong>Photon</strong> (photon.komoot.io), un buscador gratuito basado en OpenStreetMap. Si no responde, se usa el buscador del sistema Android (Geocoder), que puede ser atendido por Google. <a href="https://www.komoot.com/privacy" rel="noopener">Política de privacidad de komoot</a>.</li>
+      <li>El nombre del punto de salida que aparece en tu historial también se obtiene con el buscador del sistema Android.</li>
+    </ul>
+    <h3>Servicios de ubicación de Google Play</h3>
+    <ul>
+      <li>La app usa los servicios de ubicación de Google Play (Fused Location Provider) del propio teléfono para obtener una posición precisa. <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>.</li>
+    </ul>
+    <p>Fuera de estos casos, la app no envía información a ningún servidor. Silicon Informática no tiene servidores que reciban tus datos.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>5. Permisos y para qué sirven</h2>
+    <ul>
+      <li><strong>Ubicación precisa y en segundo plano</strong>: saber cuándo llegas a tu parada.</li>
+      <li><strong>Notificaciones</strong>: mostrar el viaje en curso, el aviso “ve alistándote” y la alarma.</li>
+      <li><strong>Alarma a pantalla completa</strong>: mostrar la alarma sobre la pantalla de bloqueo.</li>
+      <li><strong>Servicio en primer plano y mantener activo</strong>: que la vigilancia no se detenga durante el viaje.</li>
+      <li><strong>Acceso a “No molestar”</strong> (opcional): que la alarma suene aunque el teléfono esté en silencio o en No molestar. Al apagar la alarma, se restaura tu configuración.</li>
+      <li><strong>Vibración y volumen</strong>: vibrar y subir el volumen de la alarma al máximo mientras suena. Al apagarla, se restaura tu volumen.</li>
+      <li><strong>Inicio del teléfono</strong>: reanudar una alarma activa si el teléfono se reinicia.</li>
+      <li><strong>Internet</strong>: cargar el mapa y usar el buscador de lugares.</li>
+    </ul>
+    <p>Puedes revisar o quitar estos permisos en cualquier momento desde los ajustes de Android.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>6. Cuánto tiempo se guardan los datos</h2>
+    <ul>
+      <li>Las paradas, el alias y la clave se guardan hasta que los cambies o borres.</li>
+      <li>El historial guarda tus últimos 500 viajes. Puedes borrar un viaje o todo el historial desde la pestaña Historial.</li>
+      <li>Las zonas del mapa que ya viste se guardan hasta 45 días para que el mapa funcione sin internet.</li>
+      <li>Al desinstalar la app, Android borra todos estos datos del teléfono.</li>
+    </ul>
+    <p>La app desactiva las copias de seguridad automáticas en la nube de Android, así que tus datos no salen del teléfono por esa vía.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>7. Seguridad</h2>
+    <p>Los datos se guardan en el almacenamiento privado de la app, al que otras apps no pueden acceder. La clave se guarda cifrada con SHA-256 y una sal aleatoria.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>8. Menores de edad</h2>
+    <p>Aquí Bajo no está dirigida a niños menores de 13 años y no recopila a sabiendas información de menores.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>9. Tus derechos</h2>
+    <p>Como todos tus datos están en tu teléfono, tienes control total: puedes verlos, cambiarlos o borrarlos desde la app, o borrar todo desinstalándola. Si tienes dudas o quieres ejercer tus derechos de acceso, rectificación o eliminación según la ley de tu país (por ejemplo, la Ley N.° 29733 de Protección de Datos Personales del Perú), escríbenos.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>10. Cambios a esta política</h2>
+    <p>Si cambiamos esta política, publicaremos la nueva versión en esta misma página y actualizaremos la fecha de arriba.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>11. Contacto</h2>
+    <p>Silicon Informática<br>
+    Correo: <span class="pendiente">calin.telecomunicaciones@gmail.com</span></p>
+  </section>
+</main>
+
+<footer>Creado por Silicon Informática · Aquí Bajo</footer>
+</body>
+</html>
